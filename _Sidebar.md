@@ -1,4 +1,4 @@
-<details closed>
+<details open>
 <summary>Wiki Map</summary>
 <br>
 <ol>
