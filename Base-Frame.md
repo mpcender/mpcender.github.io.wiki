@@ -1,0 +1,1 @@
+Base frames (nFrame) is a virtual manipulative developed in JavaScript primarily using the CreateJS library. 
